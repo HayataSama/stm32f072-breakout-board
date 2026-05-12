@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "pin_header")(type "KiCad")(uri "${KIPRJMOD}/libs/pin_header.kicad_sym")(options "")(descr ""))
+)
